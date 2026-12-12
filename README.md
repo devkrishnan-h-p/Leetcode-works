@@ -1,25 +1,31 @@
 # LeetCode Solutions
 
-A growing collection of Python solutions to LeetCode problems. Each solution includes the problem link, a brief approach, and time and space complexity.
+A collection of accepted LeetCode solutions in Python and C++. Each solution is organized by difficulty and named with its problem number.
 
 ## Repository structure
 
-- `Easy/` — easy problems
-- `Medium/` — medium problems
-- `Hard/` — hard problems
+- `Easy/` — Easy solutions
+- `Medium/` — Medium solutions
+- `Hard/` — Hard solutions
 - `templates/` — reusable solution template
 
-Solutions use the filename format `0000-problem-name.py`, where the number is the LeetCode problem ID.
+Filenames follow the format `####-problem-name.<language extension>`.
 
 ## Solutions
 
-| # | Problem | Difficulty | Solution |
-| --- | --- | --- | --- |
-| 9 | Palindrome Number | Easy | [Python](Easy/0009-palindrome-number.py) |
+| # | Problem | Difficulty | Language | Solution |
+| --- | --- | --- | --- | --- |
+| 1 | Two Sum | Easy | C++ | [Solution](Easy/0001-two-sum.cpp) |
+| 2 | Add Two Numbers | Medium | C++ | [Solution](Medium/0002-add-two-numbers.cpp) |
+| 3 | Longest Substring Without Repeating Characters | Medium | C++ | [Solution](Medium/0003-longest-substring-without-repeating-characters.cpp) |
+| 5 | Longest Palindromic Substring | Medium | C++ | [Solution](Medium/0005-longest-palindromic-substring.cpp) |
+| 7 | Reverse Integer | Medium | C++ | [Solution](Medium/0007-reverse-integer.cpp) |
+| 9 | Palindrome Number | Easy | Python | [Solution](Easy/0009-palindrome-number.py) |
+| 2913 | Subarrays Distinct Element Sum of Squares I | Easy | C++ | [Solution](Easy/2913-subarrays-distinct-element-sum-of-squares-i.cpp) |
 
 ## Adding a solution
 
-1. Solve and understand the problem.
-2. Add a Python file under the matching difficulty folder.
-3. Use `templates/solution-template.py` as a starting point.
-4. Include the problem link, approach, and complexity.
+1. Add the solution under its difficulty folder.
+2. Use the problem number and a short problem name in the filename.
+3. Add a row to the table above with the problem link, difficulty, language, and solution path.
+4. Use `templates/solution-template.py` for Python solutions.
