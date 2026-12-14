@@ -21,6 +21,7 @@ Filenames follow the format `####-problem-name.<language extension>`.
 | 5 | Longest Palindromic Substring | Medium | C++ | [Solution](Medium/0005-longest-palindromic-substring.cpp) |
 | 7 | Reverse Integer | Medium | C++ | [Solution](Medium/0007-reverse-integer.cpp) |
 | 9 | Palindrome Number | Easy | Python | [Solution](Easy/0009-palindrome-number.py) |
+| 11 | Container With Most Water | Medium | Python | [Solution](Medium/0011-container-with-most-water.py) |
 | 2913 | Subarrays Distinct Element Sum of Squares I | Easy | C++ | [Solution](Easy/2913-subarrays-distinct-element-sum-of-squares-i.cpp) |
 
 ## Adding a solution
